@@ -46,7 +46,7 @@ http_requests_total ${requestCount}`
 
 app.get("/test", (req: Request, res: Response) => {
   writeLog("info", "Test endpoint called");
-  res.send("Log generated");
+  res.send("user Log generated");
 });
 
 app.listen(PORT, () => {
